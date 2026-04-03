@@ -44,12 +44,12 @@ See [`replication/prompts/README.md`](replication/prompts/README.md) for all pro
 
 Production-ready CLI tool implementing the IntelliSA method.
 
-**GitHub**: [intellisa-cli](https://github.com/ndryzsfdkx-source/anon-cli)
+**GitHub**: [intellisa-cli](https://github.com/ColeMei/intellisa-cli)
 
 ### Optional internals
 
-- [anon-experiments](../anon-experiments): Early GLITCH analysis, LLM prompting trials, and pseudo-label generation scripts.
-- [anon-models](../anon-models): Full student-model training and distillation pipeline used to produce the CLI’s postfilter model.
+- [experiments](https://github.com/ColeMei/intellisa-experiments): Early GLITCH analysis, LLM prompting trials, and pseudo-label generation scripts.
+- [models](https://github.com/ColeMei/intellisa-models): Full student-model training and distillation pipeline used to produce the CLI’s postfilter model.
 
 ## Data & Replication
 
@@ -66,5 +66,11 @@ Research code: Apache 2.0 (see individual repo licenses)
 ## Citation
 
 ```bibtex
-PLACEHOLDER
+@article{mei2026intellisa,
+  title   = {IntelliSA: An Intelligent Static Analyzer for IaC Security Smell Detection Using Symbolic Rules and Neural Inference},
+  author  = {Mei, Qiyue and Fu, Michael},
+  year    = {2026},
+  url     = {https://doi.org/10.48550/arXiv.2601.14595}
+}
+
 ```
